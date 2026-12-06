@@ -1,5 +1,6 @@
-[INFO] Time window since: 2026-12-04 16:07 EST  |  DOB_ONLY_GENERAL=True
+[INFO] Time window since: 2026-12-05 16:04 EST  |  DOB_ONLY_GENERAL=True
+[WARNING] SODA fetch failed: w9ak-ipjd -> 503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/w9ak-ipjd.json?%24order=%3Aupdated_at+DESC&%24limit=1000
 /home/runner/work/nyc-dev-permits-pipeline/nyc-dev-permits-pipeline/scraper.py:411: Pandas4Warning: The inplace keyword in DataFrame.sort_values is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.sort_values(by=["date", "source"], ascending=[False, True], inplace=True)
-Saved 356 rows -> nyc_developers_daily.csv
+Saved 220 rows -> nyc_developers_daily.csv
