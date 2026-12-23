@@ -1,130 +1,290 @@
 date,source,title,address,borough,developers,url
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WEST   22 STREET,Manhattan,ZAR PROPERTY NY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WEST  110 STREET,Manhattan,R.E.M. RESIDENTIAL,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,ATLANTIC AVENUE,Brooklyn,MAYTE CANTO,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,FAIRBURY AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,WEST   18 STREET,Manhattan,Howard Landman,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,182 STREET,Queens,NKD PROPERTIES OF NY LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Construction Fence,30 AVENUE,Queens,"STIVAN PLUMBING & HEATING, INC.",https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,GREENE AVENUE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,43 AVENUE,Queens,CENTRAL REALTY LIC LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,WEST  147 STREET,Manhattan,Sharptown Group LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,181 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WEST   17 STREET,Manhattan,"17 W. 17H STREET ENTERPRISES, INC.",https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST   86 STREET,Manhattan,Patricia Jones,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,WEST  121 STREET,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,SUTTER AVENUE,Brooklyn,NYC SCHOOL CONSTRUCTION AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST   29 STREET,Manhattan,Justin Kosloff,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Construction Fence,JANET PLACE,Queens,"SANFORD ESTATE DE, LLC",https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,BURKE AVENUE,Bronx,NEW YORK CITY HOUSING AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,182 STREET,Queens,NKD PROPERTIES OF NY LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST   55 STREET,Manhattan,THE STAHL ORGANIZATION,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST    9 STREET,Manhattan,Canvas,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,NEW YORK AVENUE,Brooklyn,SHINDA MANAGEMENT CORPORATION,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,119 ROAD,Queens,N/A,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Foundation,182 STREET,Queens,NKD PROPERTIES OF NY LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,20 AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,CARROLL STREET,Brooklyn,NYC SCHOOL CONSTRUCTION AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Support of Excavation,DUFFIELD STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,15 AVENUE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,PARK ROW,Manhattan,CHATHAM TOWERS INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,LEXINGTON AVENUE,Manhattan,MOSSANEN GROUP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,MENAHAN STREET,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,BROADWAY,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WEST  124 STREET,Manhattan,HARLEMUNITED.ORG,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,74 AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,PULASKI STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Foundation,43 AVENUE,Queens,GRAND CONSTRUCTION AND DEVELOPMENT,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Earth Work,182 STREET,Queens,NKD PROPERTIES OF NY LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,PRINCE STREET,Manhattan,431 HOLDING LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Earth Work,136 AVENUE,Queens,NEW AREA CONSTRUCTION INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,THOMAS S BOYLAND STREET,Brooklyn,AMBOY RESIDENCE LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,SPRING STREET,Manhattan,TARGO MANAGEMENT,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,FULTON STREET,Manhattan,COALITION FOR THE HOMELESS,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST   72 STREET,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,BAILEY AVENUE,Bronx,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Support of Excavation,24 STREET,Queens,24th Street Property LLC.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,SHAKESPEARE AVENUE,Bronx,Highbridge Community Dev. Corp,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST   28 STREET,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST    8 STREET,Manhattan,James Denton,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,MARTENSE AVENUE,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,COLLIS PLACE,Bronx,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Foundation,EAST   53 STREET,Manhattan,RAKEMA HOLDINGS,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Foundation,136 AVENUE,Queens,NEW AREA CONSTRUCTION INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,AMSTERDAM AVENUE,Manhattan,STELLAR MANAGEMENT,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,FLATBUSH AVENUE,Brooklyn,BRP COMPANIES,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,EAST   34 STREET,Manhattan,"Algin Management CO., LLC",https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,HUDSON STREET,Manhattan,BEACH LANE MANAGEMENT,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,LAFAYETTE AVENUE,Bronx,Douglaston Development,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,41 STREET,Queens,DOMAIN 41ST STREET SITE B LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST  167 STREET,Bronx,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,OCEAN AVENUE,Brooklyn,567 Ocean Condos LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,CHARLES STREET,Manhattan,Nancy Schwartz-Weinstock,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST  101 STREET,Manhattan,NEW YORK CITY HOUSING AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,11 AVENUE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,74 AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,LEE AVENUE,Brooklyn,XD DEV. GROUP LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,6 AVENUE,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,145 PLACE,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,HOWARD STREET,Manhattan,718-938-0543,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,FAIRBURY AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,206 STREET,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST  102 STREET,Manhattan,NEW YORK CITY HOUSING AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Foundation,FAIRBURY AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,NINO COURT,Staten Island,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST   63 STREET,Manhattan,Gumley Haft LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,FATHER CAPODANNO BOULEVARD,Staten Island,Residence,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,12 AVENUE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,AUBREY AVENUE,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Construction Fence,49 AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WEST    2 STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,HERKIMER STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,150 STREET,Queens,Lions Group LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WEST   57 STREET,Manhattan,ZAR PROPERTY NY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,HANCOCK STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,BAY RIDGE AVENUE,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,47 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,11 AVENUE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,136 AVENUE,Queens,NEW AREA CONSTRUCTION INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,EAST   79 STREET,Manhattan,CONTOWERS ASSOCIATES LP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,RYERSON STREET,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WEST   70 STREET,Manhattan,"AKAM ASSOCIATES, INC.",https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,ATLANTIC AVENUE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,FULTON STREET,Manhattan,COALITION FOR THE HOMELESS,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WILLIAMSBRIDGE ROAD,Bronx,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,CHEEVER PLACE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,53 AVENUE,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,168 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WINTHROP STREET,Brooklyn,"CAMBA, Inc.",https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WEST   12 STREET,Manhattan,WKGPM,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WEST  139 STREET,Manhattan,DICKENS GROUP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST   53 STREET,Manhattan,RAKEMA HOLDINGS,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,NORTH    7 STREET,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,QUINCY STREET,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Foundation,FOCH AVENUE,Staten Island,N/A,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WEST   18 STREET,Manhattan,Howard Landman,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Foundation,24 STREET,Queens,24th Street Property LLC.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,NOBLE AVENUE,Bronx,Douglaston Development,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Foundation,FATHER CAPODANNO BOULEVARD,Staten Island,Residence,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Support of Excavation,43 AVENUE,Queens,GRAND CONSTRUCTION AND DEVELOPMENT,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,2 AVENUE,Manhattan,NEW YORK CITY HOUSING AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,49 AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,PULASKI STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,WEST END AVENUE,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,30 AVENUE,Queens,"STIVAN PLUMBING & HEATING, INC.",https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,BROOME STREET,Manhattan,Le Petit Nissa,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Structural,SOUTH CONDUIT AVENUE,Queens,DO AND CO NEW YORK CATERING INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,LINWOOD STREET,Brooklyn,455 LINWOOD LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EAST   34 STREET,Manhattan,"Algin Management CO., LLC",https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,NOBLE AVENUE,Bronx,Douglaston Development,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,EDGEWATER PARK,Bronx,Mark Perricone,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,MALCOLM X BOULEVARD,Brooklyn,O & S GENERAL CONTRACTOR CORP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Construction Fence,SARATOGA AVENUE,Brooklyn,NEW PENN DEVELOPMENT HDFC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,TIERNEY PLACE,Bronx,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,Support of Excavation,JANET PLACE,Queens,"SANFORD ESTATE DE, LLC",https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Approved Permits,General Construction,STUYVESANT AVENUE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
-2026-12-22,DOB NOW: Build – Job Application Filings,New Building,EAST   83 STREET,Manhattan,213 Yorkville LLC,https://data.cityofnewyork.us/resource/w9ak-ipjd.json
-2026-12-22,DOB NOW: Build – Job Application Filings,New Building,MADISON AVENUE,Manhattan,BXP,https://data.cityofnewyork.us/resource/w9ak-ipjd.json
-2026-12-22,YIMBY,"343 Madison Avenue’s Steel Superstructure Rises in Midtown East, Manhattan",343 Madison Avenue’s Steel Superstructure Rises,Manhattan,BXP,https://newyorkyimby.com/2026/12/343-madison-avenues-steel-superstructure-rises-in-midtown-east-manhattan.html
-2026-12-22,YIMBY,"Updated Design Revealed For 1351 DeKalb Avenue in Bushwick, Brooklyn",Updated Design Revealed For 1351 DeKalb Avenue,Brooklyn,Yotam Michaeli under the Dekalb BK LLC,https://newyorkyimby.com/2026/12/updated-design-revealed-for-1351-dekalb-avenue-in-bushwick-brooklyn.html
-2026-12-22,YIMBY,"Permits Filed for 157 Smith Street in Boerum Hill, Brooklyn",157 Smith Street,Brooklyn,behind the applications. The proposed 58-foot-tall development will yield 7,https://newyorkyimby.com/2026/12/permits-filed-for-157-smith-street-in-boerum-hill-brooklyn.html
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,AMBOY ROAD,Staten Island,D. NATALE MASONRY CONSTRUCTION,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,BROAD STREET,Manhattan,"RUDIN MANAGEMENT CO., INC",https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,EAST  213 STREET,Bronx,ASM Realty Builders LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,VAN DUZER STREET,Staten Island,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,SNEDIKER AVENUE,Brooklyn,NEW PENN DEVELOPMENT HDFC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Full Demolition,NEW UTRECHT AVENUE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,CHAMBERS STREET,Manhattan,United American Land,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,WEST   23 STREET,Manhattan,COLLIERS,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,MADISON AVENUE,Manhattan,MATTHEW ADAM PROPERTIES,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,KNICKERBOCKER AVENUE,Brooklyn,RACHELLE'S YOUTH CENTER INC.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,LINCOLN PLACE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MADISON STREET,Manhattan,83 MADISON HOLDINGS LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,PINE STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,EAST  206 STREET,Bronx,QUICK BUILDERS LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,VAN DUZER STREET,Staten Island,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,128 STREET,Queens,N/A,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,DRIGGS AVENUE,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST    9 STREET,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,VAN DUZER STREET,Staten Island,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,LAFAYETTE STREET,Manhattan,NEW YORK CITY DEPARTMENT OF DESIGN,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,WHITE PLAINS ROAD,Bronx,SCG CAPITAL LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,AVENUE T,Brooklyn,COMJEM ASSOCIATES LTD,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MASPETH AVENUE,Brooklyn,NATIONAL GRID,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MAGAW PLACE,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,CONVENT AVENUE,Manhattan,CITY UNIVERSITY OF NEW YORK,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,JEWEL AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,FIFTH AVENUE,Manhattan,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,GRAVES STREET,Staten Island,WALLACE AVENUE CONST.LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,WEST  218 STREET,Manhattan,NYC PARKS & RECREATION,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,BRINSMADE AVENUE,Bronx,LOFT CONTRACTING NEW YORK,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST 201 STREET,Bronx,GERI Z DEVELOPMENT LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,AVENUE W,Brooklyn,NYC SCHOOL CONSTRUCTION AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,RUXTON AVENUE,Staten Island,DONATO INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,WADE SQUARE,Bronx,Hart group Usa LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,ATTORNEY STREET,Manhattan,LIBERTY STAR MANAGEMENT LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,EAST   22 STREET,Manhattan,CUNY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,29 AVENUE,Queens,HSU FAMILY HOLDING GROUP LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,21 AVENUE,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MONTAGUE STREET,Brooklyn,JUDITH DRIVE LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MADISON AVENUE,Manhattan,BOSTON PROPERTIES,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,BEDFORD AVENUE,Brooklyn,L3 CAPITAL LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Full Demolition,46 AVENUE,Queens,QUADRUM GLOBAL,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,4 AVENUE,Brooklyn,BRUKLYN BUILDERS INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,126 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Full Demolition,1 AVENUE,Manhattan,First & 73 LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,WILLIAMSBRIDGE ROAD,Bronx,KEYSTONE CONTRACTING CORPORATION,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,PINE STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,THIRD AVENUE,Manhattan,SL Green,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,WELLBROOK AVENUE,Staten Island,WALLACE AVENUE CONST.LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MAIN STREET,Manhattan,ISLAND HOUSE TENANTS CORP.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,WALKER STREET,Manhattan,HARDOT LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,5 STREET,Brooklyn,TITAN EQUITY GROUP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,145 AVENUE,Queens,UNITED DEVELOPERS LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,BARD AVENUE,Staten Island,CASA BELLA BUILDERS,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,11 AVENUE,Manhattan,FOUNDATIONS,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,190 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,36 STREET,Queens,SANO WRECKING LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Support of Excavation,HONEYWELL AVENUE,Bronx,EZ BUILDERS CORP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,ROCKAWAY PARKWAY,Brooklyn,TC seafood inc,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Full Demolition,NORTHERN BOULEVARD,Queens,GOODMAN,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Support of Excavation,EAST 201 STREET,Bronx,GERI Z DEVELOPMENT LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST   91 STREET,Brooklyn,19 BARBEY LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,TRUXTON STREET,Bronx,VICTORY FOODSERVICE,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,MADISON AVENUE,Manhattan,"BP 347 MADISON ASSOCIATES, LLC C/O",https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST   67 STREET,Manhattan,Memorial Sloan Kettering,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,164 STREET,Queens,NYC SCHOOL CONSTRUCTION AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,EAST  206 STREET,Bronx,QUICK BUILDERS LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,GRACE AVENUE,Bronx,ATOMIC CONTRACTING INC.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,BROADWAY,Manhattan,BURNHAM HOUSE INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,IRVING AVENUE,Brooklyn,GIROLAMO RESTORATION CORP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EASTERN PARKWAY,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,145 AVENUE,Queens,UNITED DEVELOPERS LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,WEST   39 STREET,Manhattan,Thor Equities,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,JEWEL AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,3 AVENUE,Manhattan,CORLATON REALTY INC.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,WADE SQUARE,Bronx,Hart group Usa LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Full Demolition,218 STREET,Queens,ATOMIC CONTRACTING INC.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,EAST   91 STREET,Brooklyn,19 BARBEY LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Full Demolition,40 AVENUE,Queens,VK191 PROPERTY LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,90 STREET,Queens,"LA MESA VERDE APARTMENTS, LLC",https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Support of Excavation,VAN DUZER STREET,Staten Island,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Support of Excavation,EAST  206 STREET,Bronx,QUICK BUILDERS LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,FRANKLIN STREET,Manhattan,Building Equity Management LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,GATES AVENUE,Brooklyn,NEW YORK CITY HOUSING AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,128 STREET,Queens,N/A,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,BAY RIDGE PARKWAY,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Full Demolition,MADISON STREET,Manhattan,"LBS CONSULTING SERVICES, INC",https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,COMMERCE STREET,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST   18 STREET,Manhattan,10 EAST 18TH STREET CONDOMINIUM,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,VERNON BOULEVARD,Queens,MORTAR GROUP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,VAN DUZER STREET,Staten Island,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Support of Excavation,CLARKSON AVENUE,Brooklyn,KEREN STAR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,RIVERDALE AVENUE,Bronx,BOEN CONSTRUCTION LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,UNION STREET,Brooklyn,CONGREGATION BEIS SHMUEL CHABAD,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,KNICKERBOCKER AVENUE,Brooklyn,RACHELLE'S YOUTH CENTER INC.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,WILLIAMSBRIDGE ROAD,Bronx,KEYSTONE CONTRACTING CORPORATION,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,WILLOUGHBY AVENUE,Brooklyn,NEW YORK CITY HOUSING AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,4 AVENUE,Brooklyn,BRUKLYN BUILDERS INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,CHESTNUT STREET,Brooklyn,PHIPPS HOUSES,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,EAST  203 STREET,Bronx,ZLB,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,WEST   12 STREET,Manhattan,WILLIAM GOTTLIEB MANAGEMENT CO. LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Support of Excavation,ST FELIX STREET,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST    3 STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,CLOVERDALE BOULEVARD,Queens,NA,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,14 AVENUE,Brooklyn,NYC SCHOOL CONSTRUCTION AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,PLEASANT PLAINS AVENUE,Staten Island,STOUT HOMES INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,EAST   11 STREET,Manhattan,SK DEVELOPMENT,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Support of Excavation,HENRY HUDSON PARKWAY WEST,Bronx,SEDGWICK AVENUE HOLDING LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Support of Excavation,MADISON STREET,Manhattan,"LBS CONSULTING SERVICES, INC",https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,PARSONS BOULEVARD,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,LEXINGTON AVENUE,Manhattan,MCR Hotels,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST   58 STREET,Manhattan,BESTCONTRACTOR 1 CORP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,159 AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,159 AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,COLLEGE POINT BOULEVARD,Queens,1405-1415 67 STREET LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,MALONE AVENUE,Staten Island,JM Trinity Holdings LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,HENRY HUDSON PARKWAY WEST,Bronx,SEDGWICK AVENUE HOLDING LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,WEST   25 STREET,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,BARNES AVENUE,Bronx,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,AMBOY ROAD,Staten Island,D. NATALE MASONRY CONSTRUCTION,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,33 AVENUE,Queens,Guanyin Citta of New York Inc.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,WILLOUGHBY AVENUE,Brooklyn,NEW YORK CITY HOUSING AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST   69 STREET,Manhattan,161 West 15th Street C/o Maxwell Kates,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Support of Excavation,RIVERDALE AVENUE,Bronx,BOEN CONSTRUCTION LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,LAFAYETTE AVENUE,Bronx,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Support of Excavation,WYCKOFF STREET,Brooklyn,DEVELOPING NY STATE,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,VERNON BOULEVARD,Queens,QUADRUM GLOBAL,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,RIVERDALE AVENUE,Bronx,BOEN CONSTRUCTION LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MACDOUGAL STREET,Brooklyn,NEW YORK CITY HOUSING AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,SUTPHIN BOULEVARD,Queens,Vanguard Investors Ltd,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,EAST TREMONT AVENUE,Bronx,521 TREMONT OWNER LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,167 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,ELVIN STREET,Staten Island,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,WEST   25 STREET,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,CHESTNUT STREET,Brooklyn,PHIPPS HOUSES,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,LITTLE CLOVE ROAD,Staten Island,5 LITTLE CLOVE ROAD LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,EAST  111 STREET,Manhattan,FERNANDOD ALFONSO,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,FULTON STREET,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST  165 STREET,Bronx,NEW YORK CITY HOUSING AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,CHAMBERS STREET,Manhattan,United American Land,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,TOMPKINS AVENUE,Staten Island,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,126 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,MULINER AVENUE,Bronx,AAADURGAJPROPERTIESCORP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,RIVERSIDE BOULEVARD,Manhattan,EQUITY RESIDENTIAL,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,AMSTERDAM AVENUE,Manhattan,COLUMBIA UNIVERSITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,AMBOY ROAD,Staten Island,D. NATALE MASONRY CONSTRUCTION,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,DOUGLASS STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,144 AVENUE,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,29 AVENUE,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,WYTHE AVENUE,Brooklyn,BONA LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,BRONX PARK EAST,Bronx,A Contracting Inc,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Support of Excavation,5 STREET,Brooklyn,TITAN EQUITY GROUP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,77 ROAD,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,70 AVENUE,Queens,N/A,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,ROCKAWAY AVENUE,Brooklyn,NEW PENN DEVELOPMENT HDFC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST  111 STREET,Manhattan,FERNANDOD ALFONSO,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,BRONX PARK EAST,Bronx,JUST RENOVATIONS & GC LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,195 STREET,Queens,Q & C 195 LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,MALBA DRIVE,Queens,MALBA PROPERTY LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,RYERSON STREET,Brooklyn,YS DEVELOPERS LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,126 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,197 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,UNDERHILL AVENUE,Brooklyn,Underhill Gardens LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MALCOLM X BOULEVARD,Brooklyn,NEW YORK CITY HOUSING AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,27 STREET,Queens,"CITIA  NOVA, LLC",https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,EASTERN PARKWAY,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,DECATUR STREET,Brooklyn,CHUCUITO LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,LITTLE CLOVE ROAD,Staten Island,5 LITTLE CLOVE ROAD LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,70 AVENUE,Queens,N/A,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,LEWIS AVENUE,Brooklyn,NEW YORK CITY HOUSING AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,KISSENA BOULEVARD,Queens,Kissena Fei Long Inc,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MIDLAND PARKWAY,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST   13 STREET,Manhattan,PAN AM EQUITIES,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,UNION SQUARE WEST,Manhattan,United American Land,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,91 AVENUE,Queens,Yuan CHEN,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,WEST  121 STREET,Manhattan,St. Michael Church,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MONROE STREET,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,5 AVENUE,Manhattan,Seneca Group,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,41 AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,195 STREET,Queens,Q & C 195 LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,144 AVENUE,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,LIVERMORE AVENUE,Staten Island,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,BOSTON ROAD,Bronx,Civic Bronx LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,BEACH   36 STREET,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,BEACH CHANNEL DRIVE,Queens,"Beach Channel Drive Lot, LLC",https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,WOODLAND AVENUE,Staten Island,BELAIR RIDGE DEVELOPMENT CORP.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,WALKER STREET,Manhattan,HARDOT LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,PARK AVENUE,Bronx,BREAKING GROUND,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,PALO ALTO AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST  159 STREET,Bronx,ORENCOGROUP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,78 STREET,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,THIRD AVENUE,Manhattan,SL Green,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,NORTH RAILROAD AVENUE,Staten Island,"INFINITY ELECTRIC, INC.",https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,CORPORAL KENNEDY STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,JEWEL AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,OCEAN PARKWAY,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,WEST   12 STREET,Manhattan,RORY RIGGS,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,77 ROAD,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST  206 STREET,Bronx,QUICK BUILDERS LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,BLAKE AVENUE,Brooklyn,NEW PENN DEVELOPMENT HDFC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,WEST   37 STREET,Manhattan,FY & SONS TIC LLC.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,FRANCIS LEWIS BOULEVARD,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST  129 STREET,Manhattan,Emradale Realty LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,53 STREET,Brooklyn,NA,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,SPOFFORD AVENUE,Bronx,BOULEVARD TOGETHER DEVELOPER LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MALBA DRIVE,Queens,MALBA PROPERTY LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,EAST   42 STREET,Manhattan,"122 EAST 42ND ST., LLC.",https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,HARBORVIEW PLACE,Staten Island,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,SHELL ROAD,Brooklyn,NYPD,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Full Demolition,VERNON BOULEVARD,Queens,QUADRUM GLOBAL,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST TREMONT AVENUE,Bronx,CELTIC SERVICES NYC INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,UNIVERSITY AVENUE,Bronx,ROCKAWAWY EQUITIES NY LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,SUTTER AVENUE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,HINSDALE STREET,Brooklyn,NEW PENN DEVELOPMENT HDFC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,COMMERCE STREET,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MORRIS PARK AVENUE,Bronx,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,128 STREET,Queens,N/A,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,62 STREET,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,MADISON STREET,Manhattan,83 MADISON HOLDINGS LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,EAST    9 STREET,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,6 AVENUE,Brooklyn,Haft family trust,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,DOVER STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,MAYDA ROAD,Queens,ZMIROT LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Support of Excavation,MADISON AVENUE,Manhattan,"BP 347 MADISON ASSOCIATES, LLC C/O",https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,DARTMOUTH STREET,Queens,BK LINCOLN HOLDINGS LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,AVENUE V,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,FORT HAMILTON PARKWAY,Brooklyn,LAN SHU INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,YELLOWSTONE BOULEVARD,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,WOODWARD AVENUE,Queens,STRATEGY INNOVATION & ACTION LAB,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,WEST   60 STREET,Manhattan,FORDHAM UNIVERSITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,83 PLACE,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,MALONE AVENUE,Staten Island,JM Trinity Holdings LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,117 ROAD,Queens,ETHAN CONSTRUCTION & PIPING LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,VICTORY BOULEVARD,Staten Island,CITY UNIVERSITY OF NEW YORK,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST   24 STREET,Manhattan,ORSID REALTY CORP,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,UNDERHILL AVENUE,Brooklyn,Underhill Gardens LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Full Demolition,FREEMAN STREET,Bronx,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,PARK AVENUE,Manhattan,Daniel Fox,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,WEST  144 STREET,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST   19 STREET,Manhattan,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,SHORE ROAD,Brooklyn,XAVERIAN HIGH SCHOOL,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,250 STREET,Queens,KINGSLAND PROPERTIES,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,197 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,3 AVENUE,Brooklyn,POWERHOUSE ARTS,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,WADE SQUARE,Bronx,Hart group Usa LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,QUINCY STREET,Brooklyn,NEW YORK CITY HOUSING AUTHORITY,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,PALO ALTO AVENUE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,READE STREET,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,223 STREET,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,MIDLAND PARKWAY,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,MONTAUK AVENUE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,CENTRAL PARK WEST,Manhattan,CENTURY CONDOMINUIM,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,29 AVENUE,Queens,HSU FAMILY HOLDING GROUP LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Full Demolition,TIEMANN AVENUE,Bronx,3539 TIEMANN LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,BEACH   48 STREET,Brooklyn,ABOVE CONSTRUCTION CORP.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,COLLFIELD AVENUE,Staten Island,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,61 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,HARMAN STREET,Brooklyn,BRUKLYN BUILDERS INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,20 AVENUE,Queens,Consolidated Edison of New York,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,WEST   72 STREET,Manhattan,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,CENTRAL PARK WEST,Manhattan,James NEDERLANDER,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,WYTHE AVENUE,Brooklyn,BONA LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Full Demolition,HONEYWELL AVENUE,Bronx,RCM GROUP INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,MIDLAND PARKWAY,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Foundation,132 AVENUE,Queens,ETHAN CONSTRUCTION & PIPING LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,FINDLAY AVENUE,Bronx,Findlay House c/o Lemle & Wolff Co,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,148 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,NEW YORK AVENUE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,EAST   22 STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,DOVER STREET,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Construction Fence,MADISON AVENUE,Manhattan,PLATFORM SOLUTIONS INC.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,77 ROAD,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,15 STREET,Brooklyn,INDIVIDUAL,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,NEW YORK AVENUE,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,57 AVENUE,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Earth Work,WHITE PLAINS ROAD,Bronx,SCG CAPITAL LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,68 DRIVE,Queens,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,VANDERVOORT AVENUE,Brooklyn,NATIONAL GRID,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,197 STREET,Queens,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,Structural,AVENUE V,Brooklyn,PR,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,PROSPECT PLACE,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,DIVISION AVENUE,Brooklyn,DIVISION HOUSING CORP.,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,OVINGTON AVENUE,Brooklyn,Not Applicable,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Approved Permits,General Construction,QUEENS BOULEVARD,Queens,NOSTRAND LAND LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json
+2026-12-23,DOB NOW: Build – Job Application Filings,Full Demolition,VERNON BOULEVARD,Queens,PR,https://data.cityofnewyork.us/resource/w9ak-ipjd.json
+2026-12-23,YIMBY,"262 Fifth Avenue Nears Completion in NoMad, Manhattan",262 Fifth Avenue Nears Completion,Manhattan,Boris Kuzinez of Five Points Development,https://newyorkyimby.com/2026/12/262-fifth-avenue-nears-completion-in-nomad-manhattan.html
+2026-12-23,YIMBY,"1,014-Unit Second Phase of Greenpoint Landing Begins Construction in Greenpoint, Brooklyn","1,014-Unit Second Phase of Greenpoint Landing Begins Construction",Brooklyn,Park Tower Group; InterVest Capital Partners; Additional retailers are expected to be announced in the coming months. J.P. Morgan and Oxford Properties,https://newyorkyimby.com/2026/12/1014-unit-second-phase-of-greenpoint-landing-begins-construction-in-greenpoint-brooklyn.html
+2026-12-23,YIMBY,"Financing Closed For Renova East At 310 East 161st Street In Concourse Village, The Bronx","Financing Closed For Renova East At 310 East 161st Street In Concourse Village, The Bronx",Bronx,Gilbane Development,https://newyorkyimby.com/2026/12/financing-closed-for-renova-east-at-310-east-161st-street-in-concourse-village-the-bronx.html
+2026-12-23,YIMBY,New Permits Filed for 89 Ludlow Street on the Lower East Side of Manhattan,New  89 Ludlow Street on the Lower East Side of Manhattan,Manhattan,behind the applications. Previous permits filed in 2020 called for a 12-story mixed-use building. The proposed 140-foot-tall development will yield 41,https://newyorkyimby.com/2026/12/new-permits-filed-for-89-ludlow-street-on-the-lower-east-side-of-manhattan.html
